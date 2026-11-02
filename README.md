@@ -1,2 +1,2 @@
-# DFU-Wound-Detection
-Diabetic Foot Ulcer Detection Using Transfer Learning
+README.md
+包含專題介紹、研究目標、資料集、五組實驗、研究流程、六人分工與目前進度。
