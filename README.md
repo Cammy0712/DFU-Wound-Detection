@@ -41,7 +41,7 @@
 | 品婕 | 第二章：核心技術與相關研究 |
 | 鉯喬 | 第二章：現有方案與研究缺口 |
 | 思宇 | 第三章：模型設計與實驗方法 |
-| 昱宏 | 第三章：資料集與前處理 |
+| 育宏 | 第三章：資料集與前處理 |
 
 ## 工作進度
 透過 [GitHub Issues](https://github.com/Cammy0712/DFU-Wound-Detection/issues) 追蹤各組員任務，並使用 GitHub Projects 管理 Todo、In Progress、Done 狀態。
