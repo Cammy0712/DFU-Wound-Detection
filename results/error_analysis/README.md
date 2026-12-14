@@ -16,7 +16,7 @@
 2. 「執行階段 → 變更執行階段類型」選 **T4 GPU**；
 3. 「執行階段 → 全部執行」（約 5–10 分鐘）。資料集由 kagglehub 自動下載；第一格會安裝 scikit-learn 1.6.1，以重現期中切分；
 4. 確認 Step 5「重現核對」全部 ✔，Step 7 顯示「與期中一致 True」；
-5. 最後一格會下載 `error_analysis_日期.zip`，內容應與本資料夾相同（另含權重與案例影像）。
+5. 最後一格會下載 `error_analysis_日期.zip`，內容應與本資料夾相同（另含權重與案例影像；案例影像請勿上傳）。
 
 本次執行的重現核對：切分、E3 與 E4（seed 42）測試結果皆與期中一致（`reproduction_check.csv`）。
 
@@ -38,15 +38,13 @@
 
 Grad-CAM 程式：`src/gradcam.py`（與 Notebook 內嵌的版本相同）。
 
-## 不在 GitHub 上的檔案（組內雲端，不公開）
+## 不在 GitHub 上的檔案
 
-依組長指示，以下檔案含資料集影像或為模型權重，只放組內雲端：
+依組長指示：
 
-- `cases/`：28 個 Grad-CAM 案例的原圖、熱圖、疊圖（84 張 PNG）
-- `gradcam_overview_E3_seed42.png`、`gradcam_overview_E4_seed42.png`：含原始影像的總覽圖
-- `weights/E3_seed42.pt`、`weights/E4_seed42.pt`：模型權重
-
-雲端連結：【待補】
+- **模型權重**（`weights/E3_seed42.pt`、`weights/E4_seed42.pt`）：放在組內雲端的「模型權重」資料夾（連結請洽組長）。
+- **Grad-CAM 分析結果**（本資料夾的 CSV、混淆矩陣、model_card）：另外備份於組內雲端的「Grad-CAM 分析」資料夾。
+- **含資料集影像的檔案**（`cases/` 的 84 張案例圖、`gradcam_overview_E3_seed42.png`、`gradcam_overview_E4_seed42.png`）：資料集授權不明，**只保留在負責人本機，不上傳 GitHub 或雲端**。執行 Notebook 即可重新產生。
 
 ## 注意
 
