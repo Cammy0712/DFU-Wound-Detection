@@ -1,0 +1,103 @@
+{
+  "task": "DFU patch binary classification (research use only, not for clinical diagnosis)",
+  "class_order": {
+    "0": "Normal",
+    "1": "Abnormal (ulcer, positive class)"
+  },
+  "preprocessing": "RGB -> resize 224x224 (bilinear) -> ToTensor -> Normalize(ImageNet mean/std)",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "output": "softmax[:, 1] = P(Abnormal)",
+  "gradcam": {
+    "target_layer": {
+      "resnet18": "layer4[-1]",
+      "effb0": "features[-1]"
+    },
+    "target_class": 1
+  },
+  "split": {
+    "train": 739,
+    "val": 155,
+    "test": 161,
+    "split_seed_range": "42-81"
+  },
+  "models": [
+    {
+      "tag": "E3",
+      "seed": 42,
+      "arch": "resnet18",
+      "name": "ResNet-18（ImageNet 預訓練）無增強",
+      "weights": "outputs/error_analysis/weights/E3_seed42.pt",
+      "best_epoch": 1,
+      "thr_default": 0.5,
+      "thr_HR": 0.981124,
+      "test_at_0_5": {
+        "Accuracy": 0.9689,
+        "Precision": 0.939,
+        "Recall": 1.0,
+        "Specificity": 0.9405,
+        "F1": 0.9686,
+        "TN": 79.0,
+        "FP": 5.0,
+        "FN": 0.0,
+        "TP": 77.0
+      },
+      "test_at_HR": {
+        "Accuracy": 0.9876,
+        "Precision": 1.0,
+        "Recall": 0.974,
+        "Specificity": 1.0,
+        "F1": 0.9868,
+        "TN": 84.0,
+        "FP": 0.0,
+        "FN": 2.0,
+        "TP": 75.0
+      }
+    },
+    {
+      "tag": "E4",
+      "seed": 42,
+      "arch": "effb0",
+      "name": "EfficientNet-B0（ImageNet 預訓練）+ 增強 [提出方法]",
+      "weights": "outputs/error_analysis/weights/E4_seed42.pt",
+      "best_epoch": 6,
+      "thr_default": 0.5,
+      "thr_HR": 0.94757,
+      "test_at_0_5": {
+        "Accuracy": 0.9814,
+        "Precision": 0.9625,
+        "Recall": 1.0,
+        "Specificity": 0.9643,
+        "F1": 0.9809,
+        "TN": 81.0,
+        "FP": 3.0,
+        "FN": 0.0,
+        "TP": 77.0
+      },
+      "test_at_HR": {
+        "Accuracy": 0.9814,
+        "Precision": 0.9868,
+        "Recall": 0.974,
+        "Specificity": 0.9881,
+        "F1": 0.9804,
+        "TN": 83.0,
+        "FP": 1.0,
+        "FN": 2.0,
+        "TP": 75.0
+      }
+    }
+  ],
+  "environment": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130"
+  }
+}
