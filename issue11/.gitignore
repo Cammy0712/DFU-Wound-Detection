@@ -1,0 +1,12 @@
+weights/*
+*.pt
+__pycache__/
+private*/
+
+.venv/
+feedback.csv
+test_cases_all.csv
+
+DFU_test*/
+*.zip
+*.pth
