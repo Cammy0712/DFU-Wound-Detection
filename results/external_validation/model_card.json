@@ -1,0 +1,28 @@
+{
+  "selected": "E4 seed 42",
+  "name": "EfficientNet-B0（ImageNet 預訓練）+ 增強 [提出方法]",
+  "selection_rule": "val macro-F1 → val CE → fewer params",
+  "class_order": [
+    "Normal",
+    "Abnormal"
+  ],
+  "positive_class": "Abnormal (index 1)",
+  "input": "RGB, 224x224, bilinear resize",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "output": "softmax[:,1] = P(Abnormal)",
+  "thr_default": 0.5,
+  "thr_high_recall": 0.9134121537208557,
+  "intended_input": "皮膚區塊影像（與 Patches 相同，非整隻腳照片）",
+  "note": "研究用途，不作臨床診斷"
+}
