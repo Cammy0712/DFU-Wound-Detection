@@ -1,0 +1,1056 @@
+﻿file,label,group,split
+DFU/Patches/Normal(Healthy skin)/208.jpg,0,448,test
+DFU/Patches/Normal(Healthy skin)/473.jpg,0,449,train
+DFU/Patches/Normal(Healthy skin)/333.jpg,0,450,test
+DFU/Patches/Normal(Healthy skin)/537.jpg,0,659,train
+DFU/Patches/Normal(Healthy skin)/45.jpg,0,0,train
+DFU/Patches/Normal(Healthy skin)/369.jpg,0,659,train
+DFU/Patches/Normal(Healthy skin)/56.jpg,0,451,train
+DFU/Patches/Normal(Healthy skin)/89.jpg,0,1,train
+DFU/Patches/Normal(Healthy skin)/20.jpg,0,2,train
+DFU/Patches/Normal(Healthy skin)/275.jpg,0,452,train
+DFU/Patches/Normal(Healthy skin)/212.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/239.jpg,0,664,train
+DFU/Patches/Normal(Healthy skin)/58.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/150.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/6.jpg,0,453,train
+DFU/Patches/Normal(Healthy skin)/109.jpg,0,454,val
+DFU/Patches/Normal(Healthy skin)/149.jpg,0,455,train
+DFU/Patches/Normal(Healthy skin)/187.jpg,0,456,val
+DFU/Patches/Normal(Healthy skin)/521.jpg,0,457,train
+DFU/Patches/Normal(Healthy skin)/436.jpg,0,458,train
+DFU/Patches/Normal(Healthy skin)/76.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/355.jpg,0,459,test
+DFU/Patches/Normal(Healthy skin)/516.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/71.jpg,0,656,train
+DFU/Patches/Normal(Healthy skin)/474.jpg,0,460,train
+DFU/Patches/Normal(Healthy skin)/501.jpg,0,461,train
+DFU/Patches/Normal(Healthy skin)/342.jpg,0,462,train
+DFU/Patches/Normal(Healthy skin)/429.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/377.jpg,0,463,train
+DFU/Patches/Normal(Healthy skin)/272.jpg,0,464,val
+DFU/Patches/Normal(Healthy skin)/270.jpg,0,465,train
+DFU/Patches/Normal(Healthy skin)/182.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/215.jpg,0,3,val
+DFU/Patches/Normal(Healthy skin)/489.jpg,0,466,train
+DFU/Patches/Normal(Healthy skin)/185.jpg,0,467,test
+DFU/Patches/Normal(Healthy skin)/243.jpg,0,468,train
+DFU/Patches/Normal(Healthy skin)/153.jpg,0,469,train
+DFU/Patches/Normal(Healthy skin)/189.jpg,0,4,train
+DFU/Patches/Normal(Healthy skin)/143.jpg,0,470,train
+DFU/Patches/Normal(Healthy skin)/476.jpg,0,471,train
+DFU/Patches/Normal(Healthy skin)/327.jpg,0,472,train
+DFU/Patches/Normal(Healthy skin)/253.jpg,0,473,train
+DFU/Patches/Normal(Healthy skin)/343.jpg,0,474,train
+DFU/Patches/Normal(Healthy skin)/115.jpg,0,475,val
+DFU/Patches/Normal(Healthy skin)/131.jpg,0,476,train
+DFU/Patches/Normal(Healthy skin)/446.jpg,0,477,test
+DFU/Patches/Normal(Healthy skin)/425.jpg,0,478,val
+DFU/Patches/Normal(Healthy skin)/5.jpg,0,479,train
+DFU/Patches/Normal(Healthy skin)/366.jpg,0,480,test
+DFU/Patches/Normal(Healthy skin)/151.jpg,0,481,train
+DFU/Patches/Normal(Healthy skin)/426.jpg,0,453,train
+DFU/Patches/Normal(Healthy skin)/503.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/8.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/440.jpg,0,482,train
+DFU/Patches/Normal(Healthy skin)/260.jpg,0,483,train
+DFU/Patches/Normal(Healthy skin)/534.jpg,0,484,train
+DFU/Patches/Normal(Healthy skin)/202.jpg,0,485,train
+DFU/Patches/Normal(Healthy skin)/84.jpg,0,486,train
+DFU/Patches/Normal(Healthy skin)/237.jpg,0,487,val
+DFU/Patches/Normal(Healthy skin)/273.jpg,0,457,train
+DFU/Patches/Normal(Healthy skin)/286.jpg,0,479,train
+DFU/Patches/Normal(Healthy skin)/283.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/486.jpg,0,473,train
+DFU/Patches/Normal(Healthy skin)/513.jpg,0,488,train
+DFU/Patches/Normal(Healthy skin)/85.jpg,0,5,train
+DFU/Patches/Normal(Healthy skin)/359.jpg,0,489,train
+DFU/Patches/Normal(Healthy skin)/67.jpg,0,490,train
+DFU/Patches/Normal(Healthy skin)/265.jpg,0,6,train
+DFU/Patches/Normal(Healthy skin)/289.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/118.jpg,0,492,test
+DFU/Patches/Normal(Healthy skin)/361.jpg,0,493,train
+DFU/Patches/Normal(Healthy skin)/82.jpg,0,494,val
+DFU/Patches/Normal(Healthy skin)/443.jpg,0,495,train
+DFU/Patches/Normal(Healthy skin)/295.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/176.jpg,0,658,val
+DFU/Patches/Normal(Healthy skin)/279.jpg,0,497,train
+DFU/Patches/Normal(Healthy skin)/30.jpg,0,476,train
+DFU/Patches/Normal(Healthy skin)/97.jpg,0,480,test
+DFU/Patches/Normal(Healthy skin)/334.jpg,0,498,val
+DFU/Patches/Normal(Healthy skin)/106.jpg,0,455,train
+DFU/Patches/Normal(Healthy skin)/314 - Copy.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/163.jpg,0,499,train
+DFU/Patches/Normal(Healthy skin)/113.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/160.jpg,0,500,train
+DFU/Patches/Normal(Healthy skin)/518.jpg,0,501,train
+DFU/Patches/Normal(Healthy skin)/38.jpg,0,502,train
+DFU/Patches/Normal(Healthy skin)/463.jpg,0,456,val
+DFU/Patches/Normal(Healthy skin)/349.jpg,0,486,train
+DFU/Patches/Normal(Healthy skin)/490.jpg,0,497,train
+DFU/Patches/Normal(Healthy skin)/328.jpg,0,503,test
+DFU/Patches/Normal(Healthy skin)/211.jpg,0,504,test
+DFU/Patches/Normal(Healthy skin)/42.jpg,0,505,train
+DFU/Patches/Normal(Healthy skin)/291.jpg,0,506,train
+DFU/Patches/Normal(Healthy skin)/197.jpg,0,507,train
+DFU/Patches/Normal(Healthy skin)/33.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/10.jpg,0,508,test
+DFU/Patches/Normal(Healthy skin)/234.jpg,0,656,train
+DFU/Patches/Normal(Healthy skin)/178.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/54.jpg,0,472,train
+DFU/Patches/Normal(Healthy skin)/271.jpg,0,509,test
+DFU/Patches/Normal(Healthy skin)/251.jpg,0,466,train
+DFU/Patches/Normal(Healthy skin)/130.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/62.jpg,0,498,val
+DFU/Patches/Normal(Healthy skin)/278.jpg,0,511,train
+DFU/Patches/Normal(Healthy skin)/500.jpg,0,512,train
+DFU/Patches/Normal(Healthy skin)/156.jpg,0,478,val
+DFU/Patches/Normal(Healthy skin)/380.jpg,0,513,val
+DFU/Patches/Normal(Healthy skin)/120.jpg,0,7,train
+DFU/Patches/Normal(Healthy skin)/456.jpg,0,467,test
+DFU/Patches/Normal(Healthy skin)/35.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/290.jpg,0,508,test
+DFU/Patches/Normal(Healthy skin)/61.jpg,0,8,test
+DFU/Patches/Normal(Healthy skin)/190.jpg,0,667,val
+DFU/Patches/Normal(Healthy skin)/124.jpg,0,453,train
+DFU/Patches/Normal(Healthy skin)/441.jpg,0,515,train
+DFU/Patches/Normal(Healthy skin)/353.jpg,0,516,train
+DFU/Patches/Normal(Healthy skin)/191.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/512.jpg,0,668,train
+DFU/Patches/Normal(Healthy skin)/427.jpg,0,667,val
+DFU/Patches/Normal(Healthy skin)/59.jpg,0,9,train
+DFU/Patches/Normal(Healthy skin)/379.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/73.jpg,0,459,test
+DFU/Patches/Normal(Healthy skin)/313.jpg,0,463,train
+DFU/Patches/Normal(Healthy skin)/188.jpg,0,517,train
+DFU/Patches/Normal(Healthy skin)/274.jpg,0,501,train
+DFU/Patches/Normal(Healthy skin)/98.jpg,0,518,train
+DFU/Patches/Normal(Healthy skin)/375.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/396.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/41.jpg,0,10,test
+DFU/Patches/Normal(Healthy skin)/480.jpg,0,661,train
+DFU/Patches/Normal(Healthy skin)/527.jpg,0,519,test
+DFU/Patches/Normal(Healthy skin)/248.jpg,0,520,train
+DFU/Patches/Normal(Healthy skin)/123.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/230.jpg,0,521,train
+DFU/Patches/Normal(Healthy skin)/408.jpg,0,522,train
+DFU/Patches/Normal(Healthy skin)/509.jpg,0,523,train
+DFU/Patches/Normal(Healthy skin)/256.jpg,0,668,train
+DFU/Patches/Normal(Healthy skin)/247.jpg,0,524,train
+DFU/Patches/Normal(Healthy skin)/477.jpg,0,525,train
+DFU/Patches/Normal(Healthy skin)/94.jpg,0,516,train
+DFU/Patches/Normal(Healthy skin)/362.jpg,0,526,train
+DFU/Patches/Normal(Healthy skin)/60.jpg,0,527,test
+DFU/Patches/Normal(Healthy skin)/221.jpg,0,528,test
+DFU/Patches/Normal(Healthy skin)/167.jpg,0,522,train
+DFU/Patches/Normal(Healthy skin)/57.jpg,0,503,test
+DFU/Patches/Normal(Healthy skin)/515.jpg,0,529,val
+DFU/Patches/Normal(Healthy skin)/227.jpg,0,529,val
+DFU/Patches/Normal(Healthy skin)/112.jpg,0,530,train
+DFU/Patches/Normal(Healthy skin)/372.jpg,0,531,train
+DFU/Patches/Normal(Healthy skin)/478.jpg,0,658,val
+DFU/Patches/Normal(Healthy skin)/193.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/374.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/452.jpg,0,532,train
+DFU/Patches/Normal(Healthy skin)/152.jpg,0,664,train
+DFU/Patches/Normal(Healthy skin)/368.jpg,0,533,train
+DFU/Patches/Normal(Healthy skin)/506.jpg,0,534,train
+DFU/Patches/Normal(Healthy skin)/192.jpg,0,532,train
+DFU/Patches/Normal(Healthy skin)/412.jpg,0,481,train
+DFU/Patches/Normal(Healthy skin)/91.jpg,0,535,train
+DFU/Patches/Normal(Healthy skin)/82 - Copy.jpg,0,494,val
+DFU/Patches/Normal(Healthy skin)/9.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/101.jpg,0,11,train
+DFU/Patches/Normal(Healthy skin)/99.jpg,0,536,val
+DFU/Patches/Normal(Healthy skin)/382.jpg,0,537,val
+DFU/Patches/Normal(Healthy skin)/311.jpg,0,538,test
+DFU/Patches/Normal(Healthy skin)/241.jpg,0,539,val
+DFU/Patches/Normal(Healthy skin)/397.jpg,0,540,train
+DFU/Patches/Normal(Healthy skin)/37.jpg,0,541,train
+DFU/Patches/Normal(Healthy skin)/340.jpg,0,470,train
+DFU/Patches/Normal(Healthy skin)/435.jpg,0,542,train
+DFU/Patches/Normal(Healthy skin)/1.jpg,0,12,train
+DFU/Patches/Normal(Healthy skin)/524.jpg,0,543,train
+DFU/Patches/Normal(Healthy skin)/529.jpg,0,452,train
+DFU/Patches/Normal(Healthy skin)/177.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/186.jpg,0,544,val
+DFU/Patches/Normal(Healthy skin)/358.jpg,0,545,train
+DFU/Patches/Normal(Healthy skin)/69.jpg,0,470,train
+DFU/Patches/Normal(Healthy skin)/468.jpg,0,507,train
+DFU/Patches/Normal(Healthy skin)/414.jpg,0,455,train
+DFU/Patches/Normal(Healthy skin)/75.jpg,0,669,train
+DFU/Patches/Normal(Healthy skin)/403.jpg,0,546,train
+DFU/Patches/Normal(Healthy skin)/117.jpg,0,547,train
+DFU/Patches/Normal(Healthy skin)/81.jpg,0,489,train
+DFU/Patches/Normal(Healthy skin)/390.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/299.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/254.jpg,0,548,train
+DFU/Patches/Normal(Healthy skin)/410.jpg,0,549,train
+DFU/Patches/Normal(Healthy skin)/381.jpg,0,550,test
+DFU/Patches/Normal(Healthy skin)/535.jpg,0,511,train
+DFU/Patches/Normal(Healthy skin)/393.jpg,0,551,train
+DFU/Patches/Normal(Healthy skin)/494.jpg,0,658,val
+DFU/Patches/Normal(Healthy skin)/481.jpg,0,552,train
+DFU/Patches/Normal(Healthy skin)/401.jpg,0,553,train
+DFU/Patches/Normal(Healthy skin)/444.jpg,0,469,train
+DFU/Patches/Normal(Healthy skin)/276.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/46.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/319.jpg,0,554,train
+DFU/Patches/Normal(Healthy skin)/137.jpg,0,503,test
+DFU/Patches/Normal(Healthy skin)/525.jpg,0,555,train
+DFU/Patches/Normal(Healthy skin)/267.jpg,0,556,train
+DFU/Patches/Normal(Healthy skin)/44.jpg,0,13,val
+DFU/Patches/Normal(Healthy skin)/65.jpg,0,557,test
+DFU/Patches/Normal(Healthy skin)/50.jpg,0,558,train
+DFU/Patches/Normal(Healthy skin)/314.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/467.jpg,0,559,train
+DFU/Patches/Normal(Healthy skin)/530.jpg,0,465,train
+DFU/Patches/Normal(Healthy skin)/127.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/196.jpg,0,669,train
+DFU/Patches/Normal(Healthy skin)/29.jpg,0,670,val
+DFU/Patches/Normal(Healthy skin)/140.jpg,0,498,val
+DFU/Patches/Normal(Healthy skin)/531.jpg,0,548,train
+DFU/Patches/Normal(Healthy skin)/235.jpg,0,560,val
+DFU/Patches/Normal(Healthy skin)/415.jpg,0,544,val
+DFU/Patches/Normal(Healthy skin)/482.jpg,0,656,train
+DFU/Patches/Normal(Healthy skin)/322.jpg,0,558,train
+DFU/Patches/Normal(Healthy skin)/79.jpg,0,14,train
+DFU/Patches/Normal(Healthy skin)/302.jpg,0,506,train
+DFU/Patches/Normal(Healthy skin)/179.jpg,0,561,train
+DFU/Patches/Normal(Healthy skin)/284.jpg,0,537,val
+DFU/Patches/Normal(Healthy skin)/419.jpg,0,671,test
+DFU/Patches/Normal(Healthy skin)/285.jpg,0,453,train
+DFU/Patches/Normal(Healthy skin)/387.jpg,0,503,test
+DFU/Patches/Normal(Healthy skin)/105.jpg,0,513,val
+DFU/Patches/Normal(Healthy skin)/322 - Copy.jpg,0,558,train
+DFU/Patches/Normal(Healthy skin)/371.jpg,0,562,val
+DFU/Patches/Normal(Healthy skin)/16.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/111.jpg,0,553,train
+DFU/Patches/Normal(Healthy skin)/55.jpg,0,15,test
+DFU/Patches/Normal(Healthy skin)/317.jpg,0,563,train
+DFU/Patches/Normal(Healthy skin)/356.jpg,0,536,val
+DFU/Patches/Normal(Healthy skin)/145.jpg,0,551,train
+DFU/Patches/Normal(Healthy skin)/135.jpg,0,563,train
+DFU/Patches/Normal(Healthy skin)/23.jpg,0,508,test
+DFU/Patches/Normal(Healthy skin)/246.jpg,0,543,train
+DFU/Patches/Normal(Healthy skin)/7.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/434.jpg,0,564,train
+DFU/Patches/Normal(Healthy skin)/214.jpg,0,565,train
+DFU/Patches/Normal(Healthy skin)/225.jpg,0,566,train
+DFU/Patches/Normal(Healthy skin)/252.jpg,0,567,test
+DFU/Patches/Normal(Healthy skin)/77.jpg,0,474,train
+DFU/Patches/Normal(Healthy skin)/166.jpg,0,568,train
+DFU/Patches/Normal(Healthy skin)/292.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/80.jpg,0,569,val
+DFU/Patches/Normal(Healthy skin)/466.jpg,0,570,train
+DFU/Patches/Normal(Healthy skin)/159.jpg,0,571,test
+DFU/Patches/Normal(Healthy skin)/430.jpg,0,572,train
+DFU/Patches/Normal(Healthy skin)/464.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/458.jpg,0,573,train
+DFU/Patches/Normal(Healthy skin)/121.jpg,0,574,train
+DFU/Patches/Normal(Healthy skin)/28.jpg,0,575,train
+DFU/Patches/Normal(Healthy skin)/22.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/173.jpg,0,576,train
+DFU/Patches/Normal(Healthy skin)/378.jpg,0,563,train
+DFU/Patches/Normal(Healthy skin)/400.jpg,0,571,test
+DFU/Patches/Normal(Healthy skin)/171.jpg,0,16,train
+DFU/Patches/Normal(Healthy skin)/329.jpg,0,451,train
+DFU/Patches/Normal(Healthy skin)/258.jpg,0,661,train
+DFU/Patches/Normal(Healthy skin)/498.jpg,0,485,train
+DFU/Patches/Normal(Healthy skin)/392.jpg,0,530,train
+DFU/Patches/Normal(Healthy skin)/103.jpg,0,531,train
+DFU/Patches/Normal(Healthy skin)/174.jpg,0,573,train
+DFU/Patches/Normal(Healthy skin)/40.jpg,0,658,val
+DFU/Patches/Normal(Healthy skin)/261.jpg,0,577,train
+DFU/Patches/Normal(Healthy skin)/391.jpg,0,578,train
+DFU/Patches/Normal(Healthy skin)/451.jpg,0,517,train
+DFU/Patches/Normal(Healthy skin)/357.jpg,0,579,train
+DFU/Patches/Normal(Healthy skin)/332.jpg,0,580,train
+DFU/Patches/Normal(Healthy skin)/296.jpg,0,581,train
+DFU/Patches/Normal(Healthy skin)/346.jpg,0,582,val
+DFU/Patches/Normal(Healthy skin)/308.jpg,0,476,train
+DFU/Patches/Normal(Healthy skin)/264.jpg,0,583,train
+DFU/Patches/Normal(Healthy skin)/199.jpg,0,670,val
+DFU/Patches/Normal(Healthy skin)/310.jpg,0,584,test
+DFU/Patches/Normal(Healthy skin)/126.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/142.jpg,0,490,train
+DFU/Patches/Normal(Healthy skin)/48.jpg,0,585,train
+DFU/Patches/Normal(Healthy skin)/339.jpg,0,586,train
+DFU/Patches/Normal(Healthy skin)/532.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/280.jpg,0,587,test
+DFU/Patches/Normal(Healthy skin)/169.jpg,0,17,train
+DFU/Patches/Normal(Healthy skin)/421.jpg,0,499,train
+DFU/Patches/Normal(Healthy skin)/449.jpg,0,504,test
+DFU/Patches/Normal(Healthy skin)/194.jpg,0,572,train
+DFU/Patches/Normal(Healthy skin)/180.jpg,0,449,train
+DFU/Patches/Normal(Healthy skin)/104.jpg,0,588,train
+DFU/Patches/Normal(Healthy skin)/24.jpg,0,506,train
+DFU/Patches/Normal(Healthy skin)/155.jpg,0,495,train
+DFU/Patches/Normal(Healthy skin)/88.jpg,0,18,train
+DFU/Patches/Normal(Healthy skin)/465.jpg,0,589,train
+DFU/Patches/Normal(Healthy skin)/344.jpg,0,656,train
+DFU/Patches/Normal(Healthy skin)/64.jpg,0,450,test
+DFU/Patches/Normal(Healthy skin)/352.jpg,0,454,val
+DFU/Patches/Normal(Healthy skin)/287.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/269.jpg,0,667,val
+DFU/Patches/Normal(Healthy skin)/326.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/420.jpg,0,561,train
+DFU/Patches/Normal(Healthy skin)/485.jpg,0,590,train
+DFU/Patches/Normal(Healthy skin)/216.jpg,0,512,train
+DFU/Patches/Normal(Healthy skin)/450.jpg,0,566,train
+DFU/Patches/Normal(Healthy skin)/158.jpg,0,546,train
+DFU/Patches/Normal(Healthy skin)/148.jpg,0,513,val
+DFU/Patches/Normal(Healthy skin)/321 - Copy.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/168.jpg,0,515,train
+DFU/Patches/Normal(Healthy skin)/31.jpg,0,584,test
+DFU/Patches/Normal(Healthy skin)/263.jpg,0,484,train
+DFU/Patches/Normal(Healthy skin)/195.jpg,0,564,train
+DFU/Patches/Normal(Healthy skin)/502.jpg,0,524,train
+DFU/Patches/Normal(Healthy skin)/255.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/114.jpg,0,579,train
+DFU/Patches/Normal(Healthy skin)/406.jpg,0,492,test
+DFU/Patches/Normal(Healthy skin)/281.jpg,0,574,train
+DFU/Patches/Normal(Healthy skin)/43.jpg,0,19,val
+DFU/Patches/Normal(Healthy skin)/138.jpg,0,472,train
+DFU/Patches/Normal(Healthy skin)/496.jpg,0,591,val
+DFU/Patches/Normal(Healthy skin)/207.jpg,0,592,train
+DFU/Patches/Normal(Healthy skin)/209.jpg,0,477,test
+DFU/Patches/Normal(Healthy skin)/100.jpg,0,659,train
+DFU/Patches/Normal(Healthy skin)/13.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/228.jpg,0,593,train
+DFU/Patches/Normal(Healthy skin)/74.jpg,0,462,train
+DFU/Patches/Normal(Healthy skin)/323.jpg,0,585,train
+DFU/Patches/Normal(Healthy skin)/337.jpg,0,594,train
+DFU/Patches/Normal(Healthy skin)/507.jpg,0,521,train
+DFU/Patches/Normal(Healthy skin)/223.jpg,0,488,train
+DFU/Patches/Normal(Healthy skin)/350.jpg,0,535,train
+DFU/Patches/Normal(Healthy skin)/417.jpg,0,476,train
+DFU/Patches/Normal(Healthy skin)/447.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/236.jpg,0,595,val
+DFU/Patches/Normal(Healthy skin)/363.jpg,0,596,val
+DFU/Patches/Normal(Healthy skin)/68.jpg,0,594,train
+DFU/Patches/Normal(Healthy skin)/53.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/83.jpg,0,545,train
+DFU/Patches/Normal(Healthy skin)/336.jpg,0,557,test
+DFU/Patches/Normal(Healthy skin)/107.jpg,0,597,test
+DFU/Patches/Normal(Healthy skin)/347.jpg,0,569,val
+DFU/Patches/Normal(Healthy skin)/354.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/154.jpg,0,598,train
+DFU/Patches/Normal(Healthy skin)/206.jpg,0,471,train
+DFU/Patches/Normal(Healthy skin)/164.jpg,0,482,train
+DFU/Patches/Normal(Healthy skin)/317 - Copy.jpg,0,563,train
+DFU/Patches/Normal(Healthy skin)/338.jpg,0,490,train
+DFU/Patches/Normal(Healthy skin)/301.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/146.jpg,0,599,train
+DFU/Patches/Normal(Healthy skin)/161.jpg,0,671,test
+DFU/Patches/Normal(Healthy skin)/198.jpg,0,542,train
+DFU/Patches/Normal(Healthy skin)/528.jpg,0,600,train
+DFU/Patches/Normal(Healthy skin)/277.jpg,0,659,train
+DFU/Patches/Normal(Healthy skin)/331.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/72.jpg,0,662,test
+DFU/Patches/Normal(Healthy skin)/257.jpg,0,601,val
+DFU/Patches/Normal(Healthy skin)/445.jpg,0,592,train
+DFU/Patches/Normal(Healthy skin)/233.jpg,0,602,train
+DFU/Patches/Normal(Healthy skin)/139.jpg,0,450,test
+DFU/Patches/Normal(Healthy skin)/318.jpg,0,505,train
+DFU/Patches/Normal(Healthy skin)/416.jpg,0,568,train
+DFU/Patches/Normal(Healthy skin)/200.jpg,0,603,train
+DFU/Patches/Normal(Healthy skin)/321.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/32.jpg,0,538,test
+DFU/Patches/Normal(Healthy skin)/488.jpg,0,601,val
+DFU/Patches/Normal(Healthy skin)/469.jpg,0,604,train
+DFU/Patches/Normal(Healthy skin)/102.jpg,0,562,val
+DFU/Patches/Normal(Healthy skin)/244.jpg,0,523,train
+DFU/Patches/Normal(Healthy skin)/323 - Copy.jpg,0,585,train
+DFU/Patches/Normal(Healthy skin)/220.jpg,0,559,train
+DFU/Patches/Normal(Healthy skin)/17.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/394.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/492.jpg,0,667,val
+DFU/Patches/Normal(Healthy skin)/157.jpg,0,605,train
+DFU/Patches/Normal(Healthy skin)/438.jpg,0,472,train
+DFU/Patches/Normal(Healthy skin)/331 - Copy.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/26.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/351.jpg,0,597,test
+DFU/Patches/Normal(Healthy skin)/183.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/39.jpg,0,563,train
+DFU/Patches/Normal(Healthy skin)/219.jpg,0,606,train
+DFU/Patches/Normal(Healthy skin)/373.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/240.jpg,0,555,train
+DFU/Patches/Normal(Healthy skin)/459.jpg,0,500,train
+DFU/Patches/Normal(Healthy skin)/288.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/360.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/315 - Copy.jpg,0,502,train
+DFU/Patches/Normal(Healthy skin)/242.jpg,0,461,train
+DFU/Patches/Normal(Healthy skin)/86.jpg,0,582,val
+DFU/Patches/Normal(Healthy skin)/229.jpg,0,668,train
+DFU/Patches/Normal(Healthy skin)/523.jpg,0,539,val
+DFU/Patches/Normal(Healthy skin)/222.jpg,0,662,test
+DFU/Patches/Normal(Healthy skin)/330.jpg,0,527,test
+DFU/Patches/Normal(Healthy skin)/15.jpg,0,584,test
+DFU/Patches/Normal(Healthy skin)/383.jpg,0,470,train
+DFU/Patches/Normal(Healthy skin)/402.jpg,0,490,train
+DFU/Patches/Normal(Healthy skin)/487.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/238.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/119.jpg,0,550,test
+DFU/Patches/Normal(Healthy skin)/165.jpg,0,607,test
+DFU/Patches/Normal(Healthy skin)/204.jpg,0,525,train
+DFU/Patches/Normal(Healthy skin)/12.jpg,0,506,train
+DFU/Patches/Normal(Healthy skin)/224.jpg,0,590,train
+DFU/Patches/Normal(Healthy skin)/141.jpg,0,540,train
+DFU/Patches/Normal(Healthy skin)/92.jpg,0,533,train
+DFU/Patches/Normal(Healthy skin)/495.jpg,0,608,test
+DFU/Patches/Normal(Healthy skin)/122.jpg,0,537,val
+DFU/Patches/Normal(Healthy skin)/293.jpg,0,584,test
+DFU/Patches/Normal(Healthy skin)/497.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/305.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/11.jpg,0,20,train
+DFU/Patches/Normal(Healthy skin)/491.jpg,0,556,train
+DFU/Patches/Normal(Healthy skin)/70.jpg,0,586,train
+DFU/Patches/Normal(Healthy skin)/439.jpg,0,598,train
+DFU/Patches/Normal(Healthy skin)/210.jpg,0,609,train
+DFU/Patches/Normal(Healthy skin)/453.jpg,0,665,train
+DFU/Patches/Normal(Healthy skin)/181.jpg,0,658,val
+DFU/Patches/Normal(Healthy skin)/484.jpg,0,528,test
+DFU/Patches/Normal(Healthy skin)/405.jpg,0,574,train
+DFU/Patches/Normal(Healthy skin)/533.jpg,0,583,train
+DFU/Patches/Normal(Healthy skin)/472.jpg,0,610,train
+DFU/Patches/Normal(Healthy skin)/259.jpg,0,611,train
+DFU/Patches/Normal(Healthy skin)/389.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/34.jpg,0,581,train
+DFU/Patches/Normal(Healthy skin)/411.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/520.jpg,0,602,train
+DFU/Patches/Normal(Healthy skin)/27.jpg,0,612,train
+DFU/Patches/Normal(Healthy skin)/432.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/370.jpg,0,518,train
+DFU/Patches/Normal(Healthy skin)/399.jpg,0,607,test
+DFU/Patches/Normal(Healthy skin)/294.jpg,0,468,train
+DFU/Patches/Normal(Healthy skin)/479.jpg,0,668,train
+DFU/Patches/Normal(Healthy skin)/409.jpg,0,605,train
+DFU/Patches/Normal(Healthy skin)/51.jpg,0,613,val
+DFU/Patches/Normal(Healthy skin)/262.jpg,0,614,train
+DFU/Patches/Normal(Healthy skin)/448.jpg,0,565,train
+DFU/Patches/Normal(Healthy skin)/132.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/52.jpg,0,615,train
+DFU/Patches/Normal(Healthy skin)/341.jpg,0,662,test
+DFU/Patches/Normal(Healthy skin)/21.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/4.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/418.jpg,0,498,val
+DFU/Patches/Normal(Healthy skin)/309.jpg,0,670,val
+DFU/Patches/Normal(Healthy skin)/365.jpg,0,551,train
+DFU/Patches/Normal(Healthy skin)/312.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/184.jpg,0,460,train
+DFU/Patches/Normal(Healthy skin)/300.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/250.jpg,0,604,train
+DFU/Patches/Normal(Healthy skin)/297.jpg,0,520,train
+DFU/Patches/Normal(Healthy skin)/493.jpg,0,509,test
+DFU/Patches/Normal(Healthy skin)/125.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/128.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/172.jpg,0,616,train
+DFU/Patches/Normal(Healthy skin)/95.jpg,0,599,train
+DFU/Patches/Normal(Healthy skin)/3.jpg,0,537,val
+DFU/Patches/Normal(Healthy skin)/442.jpg,0,616,train
+DFU/Patches/Normal(Healthy skin)/36.jpg,0,463,train
+DFU/Patches/Normal(Healthy skin)/384.jpg,0,547,train
+DFU/Patches/Normal(Healthy skin)/217.jpg,0,610,train
+DFU/Patches/Normal(Healthy skin)/536.jpg,0,587,test
+DFU/Patches/Normal(Healthy skin)/386.jpg,0,450,test
+DFU/Patches/Normal(Healthy skin)/96.jpg,0,596,val
+DFU/Patches/Normal(Healthy skin)/348.jpg,0,494,val
+DFU/Patches/Normal(Healthy skin)/404.jpg,0,513,val
+DFU/Patches/Normal(Healthy skin)/144.jpg,0,494,val
+DFU/Patches/Normal(Healthy skin)/110.jpg,0,578,train
+DFU/Patches/Normal(Healthy skin)/413.jpg,0,664,train
+DFU/Patches/Normal(Healthy skin)/407.jpg,0,588,train
+DFU/Patches/Normal(Healthy skin)/522.jpg,0,664,train
+DFU/Patches/Normal(Healthy skin)/325.jpg,0,613,val
+DFU/Patches/Normal(Healthy skin)/510.jpg,0,611,train
+DFU/Patches/Normal(Healthy skin)/437.jpg,0,536,val
+DFU/Patches/Normal(Healthy skin)/470 (2).jpg,0,577,train
+DFU/Patches/Normal(Healthy skin)/385.jpg,0,475,val
+DFU/Patches/Normal(Healthy skin)/475.jpg,0,617,train
+DFU/Patches/Normal(Healthy skin)/471.jpg,0,614,train
+DFU/Patches/Normal(Healthy skin)/63.jpg,0,580,train
+DFU/Patches/Normal(Healthy skin)/398.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/162.jpg,0,661,train
+DFU/Patches/Normal(Healthy skin)/325 - Copy.jpg,0,613,val
+DFU/Patches/Normal(Healthy skin)/231.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/316 - Copy.jpg,0,541,train
+DFU/Patches/Normal(Healthy skin)/499.jpg,0,606,train
+DFU/Patches/Normal(Healthy skin)/508.jpg,0,487,val
+DFU/Patches/Normal(Healthy skin)/19.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/201.jpg,0,458,train
+DFU/Patches/Normal(Healthy skin)/303.jpg,0,508,test
+DFU/Patches/Normal(Healthy skin)/514.jpg,0,483,train
+DFU/Patches/Normal(Healthy skin)/87.jpg,0,551,train
+DFU/Patches/Normal(Healthy skin)/47.jpg,0,554,train
+DFU/Patches/Normal(Healthy skin)/93.jpg,0,526,train
+DFU/Patches/Normal(Healthy skin)/470.jpg,0,448,test
+DFU/Patches/Normal(Healthy skin)/170.jpg,0,21,train
+DFU/Patches/Normal(Healthy skin)/428.jpg,0,669,train
+DFU/Patches/Normal(Healthy skin)/324.jpg,0,615,train
+DFU/Patches/Normal(Healthy skin)/457.jpg,0,660,train
+DFU/Patches/Normal(Healthy skin)/14.jpg,0,22,train
+DFU/Patches/Normal(Healthy skin)/519.jpg,0,560,val
+DFU/Patches/Normal(Healthy skin)/18.jpg,0,581,train
+DFU/Patches/Normal(Healthy skin)/175.jpg,0,589,train
+DFU/Patches/Normal(Healthy skin)/268.jpg,0,600,train
+DFU/Patches/Normal(Healthy skin)/517.jpg,0,464,val
+DFU/Patches/Normal(Healthy skin)/345.jpg,0,669,train
+DFU/Patches/Normal(Healthy skin)/316.jpg,0,541,train
+DFU/Patches/Normal(Healthy skin)/226.jpg,0,534,train
+DFU/Patches/Normal(Healthy skin)/462.jpg,0,603,train
+DFU/Patches/Normal(Healthy skin)/116.jpg,0,23,test
+DFU/Patches/Normal(Healthy skin)/78.jpg,0,493,train
+DFU/Patches/Normal(Healthy skin)/320.jpg,0,618,train
+DFU/Patches/Normal(Healthy skin)/367.jpg,0,455,train
+DFU/Patches/Normal(Healthy skin)/433.jpg,0,670,val
+DFU/Patches/Normal(Healthy skin)/266.jpg,0,24,train
+DFU/Patches/Normal(Healthy skin)/245.jpg,0,672,train
+DFU/Patches/Normal(Healthy skin)/335.jpg,0,540,train
+DFU/Patches/Normal(Healthy skin)/460.jpg,0,662,test
+DFU/Patches/Normal(Healthy skin)/232.jpg,0,552,train
+DFU/Patches/Normal(Healthy skin)/108.jpg,0,549,train
+DFU/Patches/Normal(Healthy skin)/49.jpg,0,618,train
+DFU/Patches/Normal(Healthy skin)/203.jpg,0,617,train
+DFU/Patches/Normal(Healthy skin)/505.jpg,0,672,train
+DFU/Patches/Normal(Healthy skin)/66.jpg,0,540,train
+DFU/Patches/Normal(Healthy skin)/511.jpg,0,661,train
+DFU/Patches/Normal(Healthy skin)/318 - Copy.jpg,0,505,train
+DFU/Patches/Normal(Healthy skin)/298.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/483.jpg,0,595,val
+DFU/Patches/Normal(Healthy skin)/306.jpg,0,575,train
+DFU/Patches/Normal(Healthy skin)/395.jpg,0,494,val
+DFU/Patches/Normal(Healthy skin)/423.jpg,0,576,train
+DFU/Patches/Normal(Healthy skin)/307.jpg,0,612,train
+DFU/Patches/Normal(Healthy skin)/504.jpg,0,567,test
+DFU/Patches/Normal(Healthy skin)/129.jpg,0,491,train
+DFU/Patches/Normal(Healthy skin)/2.jpg,0,574,train
+DFU/Patches/Normal(Healthy skin)/205.jpg,0,608,test
+DFU/Patches/Normal(Healthy skin)/422.jpg,0,657,train
+DFU/Patches/Normal(Healthy skin)/133.jpg,0,514,train
+DFU/Patches/Normal(Healthy skin)/304.jpg,0,666,test
+DFU/Patches/Normal(Healthy skin)/315.jpg,0,502,train
+DFU/Patches/Normal(Healthy skin)/134.jpg,0,496,train
+DFU/Patches/Normal(Healthy skin)/218.jpg,0,570,train
+DFU/Patches/Normal(Healthy skin)/249.jpg,0,519,test
+DFU/Patches/Normal(Healthy skin)/213.jpg,0,591,val
+DFU/Patches/Normal(Healthy skin)/431.jpg,0,599,train
+DFU/Patches/Normal(Healthy skin)/461.jpg,0,593,train
+DFU/Patches/Normal(Healthy skin)/136.jpg,0,463,train
+DFU/Patches/Normal(Healthy skin)/454.jpg,0,609,train
+DFU/Patches/Normal(Healthy skin)/364.jpg,0,599,train
+DFU/Patches/Normal(Healthy skin)/90.jpg,0,25,train
+DFU/Patches/Normal(Healthy skin)/25.jpg,0,510,val
+DFU/Patches/Normal(Healthy skin)/147.jpg,0,536,val
+DFU/Patches/Abnormal(Ulcer)/208.jpg,1,26,train
+DFU/Patches/Abnormal(Ulcer)/473.jpg,1,27,train
+DFU/Patches/Abnormal(Ulcer)/333.jpg,1,28,train
+DFU/Patches/Abnormal(Ulcer)/45.jpg,1,29,train
+DFU/Patches/Abnormal(Ulcer)/369.jpg,1,30,val
+DFU/Patches/Abnormal(Ulcer)/56.jpg,1,31,train
+DFU/Patches/Abnormal(Ulcer)/89.jpg,1,32,train
+DFU/Patches/Abnormal(Ulcer)/20.jpg,1,619,test
+DFU/Patches/Abnormal(Ulcer)/275.jpg,1,620,train
+DFU/Patches/Abnormal(Ulcer)/212.jpg,1,33,val
+DFU/Patches/Abnormal(Ulcer)/239.jpg,1,34,test
+DFU/Patches/Abnormal(Ulcer)/58.jpg,1,621,val
+DFU/Patches/Abnormal(Ulcer)/150.jpg,1,35,train
+DFU/Patches/Abnormal(Ulcer)/6.jpg,1,36,train
+DFU/Patches/Abnormal(Ulcer)/109.jpg,1,37,train
+DFU/Patches/Abnormal(Ulcer)/149.jpg,1,38,val
+DFU/Patches/Abnormal(Ulcer)/187.jpg,1,39,train
+DFU/Patches/Abnormal(Ulcer)/436.jpg,1,40,train
+DFU/Patches/Abnormal(Ulcer)/76.jpg,1,41,test
+DFU/Patches/Abnormal(Ulcer)/355.jpg,1,42,train
+DFU/Patches/Abnormal(Ulcer)/71.jpg,1,43,test
+DFU/Patches/Abnormal(Ulcer)/474.jpg,1,44,train
+DFU/Patches/Abnormal(Ulcer)/501.jpg,1,45,train
+DFU/Patches/Abnormal(Ulcer)/342.jpg,1,622,train
+DFU/Patches/Abnormal(Ulcer)/429.jpg,1,46,val
+DFU/Patches/Abnormal(Ulcer)/377.jpg,1,47,train
+DFU/Patches/Abnormal(Ulcer)/272.jpg,1,48,train
+DFU/Patches/Abnormal(Ulcer)/270.jpg,1,49,test
+DFU/Patches/Abnormal(Ulcer)/182.jpg,1,50,train
+DFU/Patches/Abnormal(Ulcer)/215.jpg,1,51,test
+DFU/Patches/Abnormal(Ulcer)/489.jpg,1,52,train
+DFU/Patches/Abnormal(Ulcer)/185.jpg,1,53,train
+DFU/Patches/Abnormal(Ulcer)/243.jpg,1,54,train
+DFU/Patches/Abnormal(Ulcer)/153.jpg,1,55,train
+DFU/Patches/Abnormal(Ulcer)/189.jpg,1,56,train
+DFU/Patches/Abnormal(Ulcer)/143.jpg,1,57,val
+DFU/Patches/Abnormal(Ulcer)/476.jpg,1,58,train
+DFU/Patches/Abnormal(Ulcer)/327.jpg,1,623,test
+DFU/Patches/Abnormal(Ulcer)/253.jpg,1,59,train
+DFU/Patches/Abnormal(Ulcer)/343.jpg,1,60,train
+DFU/Patches/Abnormal(Ulcer)/115.jpg,1,61,val
+DFU/Patches/Abnormal(Ulcer)/131.jpg,1,62,train
+DFU/Patches/Abnormal(Ulcer)/446.jpg,1,63,train
+DFU/Patches/Abnormal(Ulcer)/425.jpg,1,64,test
+DFU/Patches/Abnormal(Ulcer)/5.jpg,1,65,train
+DFU/Patches/Abnormal(Ulcer)/366.jpg,1,66,train
+DFU/Patches/Abnormal(Ulcer)/151.jpg,1,67,val
+DFU/Patches/Abnormal(Ulcer)/426.jpg,1,68,train
+DFU/Patches/Abnormal(Ulcer)/503.jpg,1,69,train
+DFU/Patches/Abnormal(Ulcer)/8.jpg,1,70,train
+DFU/Patches/Abnormal(Ulcer)/440.jpg,1,71,val
+DFU/Patches/Abnormal(Ulcer)/260.jpg,1,72,train
+DFU/Patches/Abnormal(Ulcer)/202.jpg,1,624,val
+DFU/Patches/Abnormal(Ulcer)/84.jpg,1,73,train
+DFU/Patches/Abnormal(Ulcer)/237.jpg,1,74,test
+DFU/Patches/Abnormal(Ulcer)/273.jpg,1,75,test
+DFU/Patches/Abnormal(Ulcer)/286.jpg,1,625,train
+DFU/Patches/Abnormal(Ulcer)/283.jpg,1,76,train
+DFU/Patches/Abnormal(Ulcer)/486.jpg,1,77,train
+DFU/Patches/Abnormal(Ulcer)/513.jpg,1,78,train
+DFU/Patches/Abnormal(Ulcer)/85.jpg,1,79,train
+DFU/Patches/Abnormal(Ulcer)/359.jpg,1,80,test
+DFU/Patches/Abnormal(Ulcer)/67.jpg,1,81,train
+DFU/Patches/Abnormal(Ulcer)/265.jpg,1,82,train
+DFU/Patches/Abnormal(Ulcer)/289.jpg,1,619,test
+DFU/Patches/Abnormal(Ulcer)/118.jpg,1,83,val
+DFU/Patches/Abnormal(Ulcer)/361.jpg,1,84,train
+DFU/Patches/Abnormal(Ulcer)/82.jpg,1,85,train
+DFU/Patches/Abnormal(Ulcer)/443.jpg,1,86,train
+DFU/Patches/Abnormal(Ulcer)/295.jpg,1,626,train
+DFU/Patches/Abnormal(Ulcer)/176.jpg,1,627,train
+DFU/Patches/Abnormal(Ulcer)/279.jpg,1,87,test
+DFU/Patches/Abnormal(Ulcer)/30.jpg,1,628,train
+DFU/Patches/Abnormal(Ulcer)/97.jpg,1,88,train
+DFU/Patches/Abnormal(Ulcer)/334.jpg,1,89,train
+DFU/Patches/Abnormal(Ulcer)/106.jpg,1,629,test
+DFU/Patches/Abnormal(Ulcer)/163.jpg,1,90,train
+DFU/Patches/Abnormal(Ulcer)/113.jpg,1,91,train
+DFU/Patches/Abnormal(Ulcer)/160.jpg,1,92,val
+DFU/Patches/Abnormal(Ulcer)/38.jpg,1,673,test
+DFU/Patches/Abnormal(Ulcer)/463.jpg,1,671,test
+DFU/Patches/Abnormal(Ulcer)/349.jpg,1,93,val
+DFU/Patches/Abnormal(Ulcer)/490.jpg,1,94,train
+DFU/Patches/Abnormal(Ulcer)/328.jpg,1,95,test
+DFU/Patches/Abnormal(Ulcer)/211.jpg,1,96,train
+DFU/Patches/Abnormal(Ulcer)/42.jpg,1,97,train
+DFU/Patches/Abnormal(Ulcer)/291.jpg,1,630,train
+DFU/Patches/Abnormal(Ulcer)/197.jpg,1,631,train
+DFU/Patches/Abnormal(Ulcer)/33.jpg,1,98,train
+DFU/Patches/Abnormal(Ulcer)/10.jpg,1,99,train
+DFU/Patches/Abnormal(Ulcer)/234.jpg,1,100,train
+DFU/Patches/Abnormal(Ulcer)/178.jpg,1,632,train
+DFU/Patches/Abnormal(Ulcer)/54.jpg,1,101,train
+DFU/Patches/Abnormal(Ulcer)/271.jpg,1,102,train
+DFU/Patches/Abnormal(Ulcer)/251.jpg,1,103,val
+DFU/Patches/Abnormal(Ulcer)/130.jpg,1,633,train
+DFU/Patches/Abnormal(Ulcer)/62.jpg,1,104,train
+DFU/Patches/Abnormal(Ulcer)/278.jpg,1,105,val
+DFU/Patches/Abnormal(Ulcer)/500.jpg,1,106,train
+DFU/Patches/Abnormal(Ulcer)/156.jpg,1,107,train
+DFU/Patches/Abnormal(Ulcer)/380.jpg,1,108,train
+DFU/Patches/Abnormal(Ulcer)/120.jpg,1,109,test
+DFU/Patches/Abnormal(Ulcer)/456.jpg,1,110,train
+DFU/Patches/Abnormal(Ulcer)/35.jpg,1,111,train
+DFU/Patches/Abnormal(Ulcer)/290.jpg,1,621,val
+DFU/Patches/Abnormal(Ulcer)/61.jpg,1,112,train
+DFU/Patches/Abnormal(Ulcer)/190.jpg,1,113,train
+DFU/Patches/Abnormal(Ulcer)/124.jpg,1,114,train
+DFU/Patches/Abnormal(Ulcer)/441.jpg,1,663,train
+DFU/Patches/Abnormal(Ulcer)/353.jpg,1,115,train
+DFU/Patches/Abnormal(Ulcer)/191.jpg,1,116,train
+DFU/Patches/Abnormal(Ulcer)/512.jpg,1,117,train
+DFU/Patches/Abnormal(Ulcer)/427.jpg,1,118,test
+DFU/Patches/Abnormal(Ulcer)/59.jpg,1,119,train
+DFU/Patches/Abnormal(Ulcer)/379.jpg,1,120,test
+DFU/Patches/Abnormal(Ulcer)/73.jpg,1,121,val
+DFU/Patches/Abnormal(Ulcer)/313.jpg,1,122,train
+DFU/Patches/Abnormal(Ulcer)/188.jpg,1,123,val
+DFU/Patches/Abnormal(Ulcer)/274.jpg,1,124,train
+DFU/Patches/Abnormal(Ulcer)/98.jpg,1,125,train
+DFU/Patches/Abnormal(Ulcer)/375.jpg,1,126,train
+DFU/Patches/Abnormal(Ulcer)/396.jpg,1,634,val
+DFU/Patches/Abnormal(Ulcer)/41.jpg,1,127,train
+DFU/Patches/Abnormal(Ulcer)/480.jpg,1,128,train
+DFU/Patches/Abnormal(Ulcer)/248.jpg,1,129,train
+DFU/Patches/Abnormal(Ulcer)/123.jpg,1,626,train
+DFU/Patches/Abnormal(Ulcer)/230.jpg,1,130,val
+DFU/Patches/Abnormal(Ulcer)/408.jpg,1,131,train
+DFU/Patches/Abnormal(Ulcer)/509.jpg,1,132,test
+DFU/Patches/Abnormal(Ulcer)/256.jpg,1,133,train
+DFU/Patches/Abnormal(Ulcer)/247.jpg,1,635,train
+DFU/Patches/Abnormal(Ulcer)/477.jpg,1,134,test
+DFU/Patches/Abnormal(Ulcer)/94.jpg,1,135,train
+DFU/Patches/Abnormal(Ulcer)/362.jpg,1,136,train
+DFU/Patches/Abnormal(Ulcer)/60.jpg,1,137,test
+DFU/Patches/Abnormal(Ulcer)/221.jpg,1,636,test
+DFU/Patches/Abnormal(Ulcer)/167.jpg,1,138,train
+DFU/Patches/Abnormal(Ulcer)/57.jpg,1,139,train
+DFU/Patches/Abnormal(Ulcer)/227.jpg,1,140,train
+DFU/Patches/Abnormal(Ulcer)/112.jpg,1,141,train
+DFU/Patches/Abnormal(Ulcer)/372.jpg,1,142,train
+DFU/Patches/Abnormal(Ulcer)/388.jpg,1,637,val
+DFU/Patches/Abnormal(Ulcer)/478.jpg,1,143,val
+DFU/Patches/Abnormal(Ulcer)/193.jpg,1,144,train
+DFU/Patches/Abnormal(Ulcer)/374.jpg,1,145,train
+DFU/Patches/Abnormal(Ulcer)/452.jpg,1,146,test
+DFU/Patches/Abnormal(Ulcer)/152.jpg,1,147,train
+DFU/Patches/Abnormal(Ulcer)/368.jpg,1,148,val
+DFU/Patches/Abnormal(Ulcer)/506.jpg,1,149,train
+DFU/Patches/Abnormal(Ulcer)/192.jpg,1,638,train
+DFU/Patches/Abnormal(Ulcer)/412.jpg,1,150,train
+DFU/Patches/Abnormal(Ulcer)/91.jpg,1,151,train
+DFU/Patches/Abnormal(Ulcer)/9.jpg,1,152,train
+DFU/Patches/Abnormal(Ulcer)/101.jpg,1,153,train
+DFU/Patches/Abnormal(Ulcer)/99.jpg,1,154,val
+DFU/Patches/Abnormal(Ulcer)/382.jpg,1,624,val
+DFU/Patches/Abnormal(Ulcer)/311.jpg,1,639,train
+DFU/Patches/Abnormal(Ulcer)/241.jpg,1,155,test
+DFU/Patches/Abnormal(Ulcer)/397.jpg,1,640,train
+DFU/Patches/Abnormal(Ulcer)/37.jpg,1,156,test
+DFU/Patches/Abnormal(Ulcer)/340.jpg,1,157,train
+DFU/Patches/Abnormal(Ulcer)/435.jpg,1,158,train
+DFU/Patches/Abnormal(Ulcer)/1.jpg,1,159,train
+DFU/Patches/Abnormal(Ulcer)/177.jpg,1,160,train
+DFU/Patches/Abnormal(Ulcer)/186.jpg,1,161,train
+DFU/Patches/Abnormal(Ulcer)/358.jpg,1,162,train
+DFU/Patches/Abnormal(Ulcer)/69.jpg,1,163,val
+DFU/Patches/Abnormal(Ulcer)/468.jpg,1,663,train
+DFU/Patches/Abnormal(Ulcer)/414.jpg,1,164,train
+DFU/Patches/Abnormal(Ulcer)/75.jpg,1,641,val
+DFU/Patches/Abnormal(Ulcer)/403.jpg,1,165,train
+DFU/Patches/Abnormal(Ulcer)/117.jpg,1,166,test
+DFU/Patches/Abnormal(Ulcer)/81.jpg,1,167,train
+DFU/Patches/Abnormal(Ulcer)/390.jpg,1,642,train
+DFU/Patches/Abnormal(Ulcer)/299.jpg,1,631,train
+DFU/Patches/Abnormal(Ulcer)/254.jpg,1,168,train
+DFU/Patches/Abnormal(Ulcer)/410.jpg,1,169,train
+DFU/Patches/Abnormal(Ulcer)/381.jpg,1,627,train
+DFU/Patches/Abnormal(Ulcer)/393.jpg,1,619,test
+DFU/Patches/Abnormal(Ulcer)/424.jpg,1,170,val
+DFU/Patches/Abnormal(Ulcer)/494.jpg,1,171,train
+DFU/Patches/Abnormal(Ulcer)/481.jpg,1,172,train
+DFU/Patches/Abnormal(Ulcer)/401.jpg,1,173,test
+DFU/Patches/Abnormal(Ulcer)/444.jpg,1,174,train
+DFU/Patches/Abnormal(Ulcer)/276.jpg,1,643,train
+DFU/Patches/Abnormal(Ulcer)/46.jpg,1,644,train
+DFU/Patches/Abnormal(Ulcer)/319.jpg,1,175,train
+DFU/Patches/Abnormal(Ulcer)/137.jpg,1,176,train
+DFU/Patches/Abnormal(Ulcer)/455.jpg,1,177,val
+DFU/Patches/Abnormal(Ulcer)/267.jpg,1,178,train
+DFU/Patches/Abnormal(Ulcer)/44.jpg,1,645,test
+DFU/Patches/Abnormal(Ulcer)/65.jpg,1,179,val
+DFU/Patches/Abnormal(Ulcer)/50.jpg,1,180,train
+DFU/Patches/Abnormal(Ulcer)/314.jpg,1,181,val
+DFU/Patches/Abnormal(Ulcer)/467.jpg,1,182,train
+DFU/Patches/Abnormal(Ulcer)/127.jpg,1,183,train
+DFU/Patches/Abnormal(Ulcer)/196.jpg,1,184,train
+DFU/Patches/Abnormal(Ulcer)/29.jpg,1,185,test
+DFU/Patches/Abnormal(Ulcer)/140.jpg,1,186,test
+DFU/Patches/Abnormal(Ulcer)/235.jpg,1,187,train
+DFU/Patches/Abnormal(Ulcer)/415.jpg,1,188,train
+DFU/Patches/Abnormal(Ulcer)/482.jpg,1,189,train
+DFU/Patches/Abnormal(Ulcer)/322.jpg,1,190,train
+DFU/Patches/Abnormal(Ulcer)/79.jpg,1,191,val
+DFU/Patches/Abnormal(Ulcer)/302.jpg,1,192,train
+DFU/Patches/Abnormal(Ulcer)/179.jpg,1,193,train
+DFU/Patches/Abnormal(Ulcer)/284.jpg,1,194,test
+DFU/Patches/Abnormal(Ulcer)/419.jpg,1,195,train
+DFU/Patches/Abnormal(Ulcer)/285.jpg,1,642,train
+DFU/Patches/Abnormal(Ulcer)/387.jpg,1,620,train
+DFU/Patches/Abnormal(Ulcer)/105.jpg,1,196,train
+DFU/Patches/Abnormal(Ulcer)/371.jpg,1,197,train
+DFU/Patches/Abnormal(Ulcer)/16.jpg,1,625,train
+DFU/Patches/Abnormal(Ulcer)/111.jpg,1,198,train
+DFU/Patches/Abnormal(Ulcer)/55.jpg,1,630,train
+DFU/Patches/Abnormal(Ulcer)/317.jpg,1,199,train
+DFU/Patches/Abnormal(Ulcer)/356.jpg,1,200,val
+DFU/Patches/Abnormal(Ulcer)/145.jpg,1,201,train
+DFU/Patches/Abnormal(Ulcer)/135.jpg,1,202,train
+DFU/Patches/Abnormal(Ulcer)/23.jpg,1,203,train
+DFU/Patches/Abnormal(Ulcer)/246.jpg,1,204,val
+DFU/Patches/Abnormal(Ulcer)/7.jpg,1,205,test
+DFU/Patches/Abnormal(Ulcer)/434.jpg,1,206,train
+DFU/Patches/Abnormal(Ulcer)/214.jpg,1,207,test
+DFU/Patches/Abnormal(Ulcer)/225.jpg,1,208,train
+DFU/Patches/Abnormal(Ulcer)/252.jpg,1,209,train
+DFU/Patches/Abnormal(Ulcer)/77.jpg,1,210,train
+DFU/Patches/Abnormal(Ulcer)/166.jpg,1,211,train
+DFU/Patches/Abnormal(Ulcer)/292.jpg,1,646,train
+DFU/Patches/Abnormal(Ulcer)/80.jpg,1,212,test
+DFU/Patches/Abnormal(Ulcer)/466.jpg,1,213,val
+DFU/Patches/Abnormal(Ulcer)/159.jpg,1,214,train
+DFU/Patches/Abnormal(Ulcer)/430.jpg,1,215,train
+DFU/Patches/Abnormal(Ulcer)/464.jpg,1,216,train
+DFU/Patches/Abnormal(Ulcer)/458.jpg,1,217,train
+DFU/Patches/Abnormal(Ulcer)/121.jpg,1,218,val
+DFU/Patches/Abnormal(Ulcer)/28.jpg,1,219,train
+DFU/Patches/Abnormal(Ulcer)/22.jpg,1,674,train
+DFU/Patches/Abnormal(Ulcer)/173.jpg,1,220,train
+DFU/Patches/Abnormal(Ulcer)/378.jpg,1,221,train
+DFU/Patches/Abnormal(Ulcer)/400.jpg,1,623,test
+DFU/Patches/Abnormal(Ulcer)/171.jpg,1,222,train
+DFU/Patches/Abnormal(Ulcer)/329.jpg,1,223,train
+DFU/Patches/Abnormal(Ulcer)/258.jpg,1,224,train
+DFU/Patches/Abnormal(Ulcer)/498.jpg,1,225,train
+DFU/Patches/Abnormal(Ulcer)/392.jpg,1,647,train
+DFU/Patches/Abnormal(Ulcer)/103.jpg,1,226,train
+DFU/Patches/Abnormal(Ulcer)/174.jpg,1,227,val
+DFU/Patches/Abnormal(Ulcer)/40.jpg,1,228,test
+DFU/Patches/Abnormal(Ulcer)/261.jpg,1,229,train
+DFU/Patches/Abnormal(Ulcer)/391.jpg,1,643,train
+DFU/Patches/Abnormal(Ulcer)/451.jpg,1,230,train
+DFU/Patches/Abnormal(Ulcer)/357.jpg,1,231,train
+DFU/Patches/Abnormal(Ulcer)/332.jpg,1,232,train
+DFU/Patches/Abnormal(Ulcer)/296.jpg,1,648,train
+DFU/Patches/Abnormal(Ulcer)/346.jpg,1,233,train
+DFU/Patches/Abnormal(Ulcer)/308.jpg,1,634,val
+DFU/Patches/Abnormal(Ulcer)/264.jpg,1,234,train
+DFU/Patches/Abnormal(Ulcer)/310.jpg,1,235,val
+DFU/Patches/Abnormal(Ulcer)/126.jpg,1,236,test
+DFU/Patches/Abnormal(Ulcer)/142.jpg,1,237,test
+DFU/Patches/Abnormal(Ulcer)/48.jpg,1,628,train
+DFU/Patches/Abnormal(Ulcer)/339.jpg,1,238,train
+DFU/Patches/Abnormal(Ulcer)/280.jpg,1,239,train
+DFU/Patches/Abnormal(Ulcer)/169.jpg,1,240,train
+DFU/Patches/Abnormal(Ulcer)/421.jpg,1,241,train
+DFU/Patches/Abnormal(Ulcer)/449.jpg,1,673,test
+DFU/Patches/Abnormal(Ulcer)/194.jpg,1,242,val
+DFU/Patches/Abnormal(Ulcer)/180.jpg,1,243,train
+DFU/Patches/Abnormal(Ulcer)/104.jpg,1,244,train
+DFU/Patches/Abnormal(Ulcer)/24.jpg,1,245,train
+DFU/Patches/Abnormal(Ulcer)/155.jpg,1,246,test
+DFU/Patches/Abnormal(Ulcer)/88.jpg,1,247,val
+DFU/Patches/Abnormal(Ulcer)/465.jpg,1,675,train
+DFU/Patches/Abnormal(Ulcer)/344.jpg,1,248,train
+DFU/Patches/Abnormal(Ulcer)/64.jpg,1,249,train
+DFU/Patches/Abnormal(Ulcer)/352.jpg,1,250,train
+DFU/Patches/Abnormal(Ulcer)/287.jpg,1,649,train
+DFU/Patches/Abnormal(Ulcer)/269.jpg,1,251,train
+DFU/Patches/Abnormal(Ulcer)/326.jpg,1,252,val
+DFU/Patches/Abnormal(Ulcer)/420.jpg,1,253,test
+DFU/Patches/Abnormal(Ulcer)/485.jpg,1,675,train
+DFU/Patches/Abnormal(Ulcer)/216.jpg,1,254,train
+DFU/Patches/Abnormal(Ulcer)/450.jpg,1,255,test
+DFU/Patches/Abnormal(Ulcer)/158.jpg,1,256,train
+DFU/Patches/Abnormal(Ulcer)/148.jpg,1,257,train
+DFU/Patches/Abnormal(Ulcer)/168.jpg,1,258,train
+DFU/Patches/Abnormal(Ulcer)/31.jpg,1,259,train
+DFU/Patches/Abnormal(Ulcer)/263.jpg,1,260,train
+DFU/Patches/Abnormal(Ulcer)/195.jpg,1,261,train
+DFU/Patches/Abnormal(Ulcer)/502.jpg,1,262,train
+DFU/Patches/Abnormal(Ulcer)/255.jpg,1,263,test
+DFU/Patches/Abnormal(Ulcer)/114.jpg,1,264,train
+DFU/Patches/Abnormal(Ulcer)/406.jpg,1,265,val
+DFU/Patches/Abnormal(Ulcer)/281.jpg,1,650,train
+DFU/Patches/Abnormal(Ulcer)/43.jpg,1,266,val
+DFU/Patches/Abnormal(Ulcer)/138.jpg,1,267,train
+DFU/Patches/Abnormal(Ulcer)/496.jpg,1,268,train
+DFU/Patches/Abnormal(Ulcer)/207.jpg,1,269,train
+DFU/Patches/Abnormal(Ulcer)/209.jpg,1,270,train
+DFU/Patches/Abnormal(Ulcer)/100.jpg,1,271,train
+DFU/Patches/Abnormal(Ulcer)/376.jpg,1,272,train
+DFU/Patches/Abnormal(Ulcer)/13.jpg,1,273,train
+DFU/Patches/Abnormal(Ulcer)/228.jpg,1,632,train
+DFU/Patches/Abnormal(Ulcer)/74.jpg,1,274,train
+DFU/Patches/Abnormal(Ulcer)/323.jpg,1,275,train
+DFU/Patches/Abnormal(Ulcer)/337.jpg,1,276,test
+DFU/Patches/Abnormal(Ulcer)/507.jpg,1,277,val
+DFU/Patches/Abnormal(Ulcer)/223.jpg,1,642,train
+DFU/Patches/Abnormal(Ulcer)/350.jpg,1,278,train
+DFU/Patches/Abnormal(Ulcer)/417.jpg,1,279,train
+DFU/Patches/Abnormal(Ulcer)/447.jpg,1,280,train
+DFU/Patches/Abnormal(Ulcer)/236.jpg,1,281,train
+DFU/Patches/Abnormal(Ulcer)/363.jpg,1,282,train
+DFU/Patches/Abnormal(Ulcer)/68.jpg,1,283,val
+DFU/Patches/Abnormal(Ulcer)/53.jpg,1,284,test
+DFU/Patches/Abnormal(Ulcer)/83.jpg,1,285,train
+DFU/Patches/Abnormal(Ulcer)/336.jpg,1,286,train
+DFU/Patches/Abnormal(Ulcer)/107.jpg,1,287,val
+DFU/Patches/Abnormal(Ulcer)/347.jpg,1,288,test
+DFU/Patches/Abnormal(Ulcer)/354.jpg,1,289,val
+DFU/Patches/Abnormal(Ulcer)/154.jpg,1,290,train
+DFU/Patches/Abnormal(Ulcer)/206.jpg,1,291,train
+DFU/Patches/Abnormal(Ulcer)/164.jpg,1,292,train
+DFU/Patches/Abnormal(Ulcer)/338.jpg,1,293,train
+DFU/Patches/Abnormal(Ulcer)/301.jpg,1,294,train
+DFU/Patches/Abnormal(Ulcer)/146.jpg,1,295,train
+DFU/Patches/Abnormal(Ulcer)/161.jpg,1,296,train
+DFU/Patches/Abnormal(Ulcer)/198.jpg,1,297,train
+DFU/Patches/Abnormal(Ulcer)/277.jpg,1,298,val
+DFU/Patches/Abnormal(Ulcer)/331.jpg,1,299,val
+DFU/Patches/Abnormal(Ulcer)/72.jpg,1,300,test
+DFU/Patches/Abnormal(Ulcer)/257.jpg,1,301,test
+DFU/Patches/Abnormal(Ulcer)/445.jpg,1,302,train
+DFU/Patches/Abnormal(Ulcer)/233.jpg,1,303,train
+DFU/Patches/Abnormal(Ulcer)/139.jpg,1,304,train
+DFU/Patches/Abnormal(Ulcer)/318.jpg,1,305,train
+DFU/Patches/Abnormal(Ulcer)/416.jpg,1,306,test
+DFU/Patches/Abnormal(Ulcer)/200.jpg,1,307,train
+DFU/Patches/Abnormal(Ulcer)/321.jpg,1,308,val
+DFU/Patches/Abnormal(Ulcer)/32.jpg,1,309,train
+DFU/Patches/Abnormal(Ulcer)/488.jpg,1,310,train
+DFU/Patches/Abnormal(Ulcer)/469.jpg,1,311,train
+DFU/Patches/Abnormal(Ulcer)/102.jpg,1,312,train
+DFU/Patches/Abnormal(Ulcer)/244.jpg,1,313,train
+DFU/Patches/Abnormal(Ulcer)/220.jpg,1,314,train
+DFU/Patches/Abnormal(Ulcer)/17.jpg,1,645,test
+DFU/Patches/Abnormal(Ulcer)/394.jpg,1,650,train
+DFU/Patches/Abnormal(Ulcer)/492.jpg,1,315,train
+DFU/Patches/Abnormal(Ulcer)/157.jpg,1,316,test
+DFU/Patches/Abnormal(Ulcer)/438.jpg,1,317,val
+DFU/Patches/Abnormal(Ulcer)/26.jpg,1,318,train
+DFU/Patches/Abnormal(Ulcer)/351.jpg,1,676,train
+DFU/Patches/Abnormal(Ulcer)/183.jpg,1,319,train
+DFU/Patches/Abnormal(Ulcer)/39.jpg,1,651,test
+DFU/Patches/Abnormal(Ulcer)/219.jpg,1,320,train
+DFU/Patches/Abnormal(Ulcer)/373.jpg,1,321,test
+DFU/Patches/Abnormal(Ulcer)/240.jpg,1,322,train
+DFU/Patches/Abnormal(Ulcer)/459.jpg,1,323,train
+DFU/Patches/Abnormal(Ulcer)/288.jpg,1,673,test
+DFU/Patches/Abnormal(Ulcer)/360.jpg,1,324,train
+DFU/Patches/Abnormal(Ulcer)/242.jpg,1,672,train
+DFU/Patches/Abnormal(Ulcer)/86.jpg,1,325,test
+DFU/Patches/Abnormal(Ulcer)/229.jpg,1,326,train
+DFU/Patches/Abnormal(Ulcer)/222.jpg,1,637,val
+DFU/Patches/Abnormal(Ulcer)/330.jpg,1,327,train
+DFU/Patches/Abnormal(Ulcer)/15.jpg,1,651,test
+DFU/Patches/Abnormal(Ulcer)/383.jpg,1,638,train
+DFU/Patches/Abnormal(Ulcer)/402.jpg,1,328,train
+DFU/Patches/Abnormal(Ulcer)/487.jpg,1,329,val
+DFU/Patches/Abnormal(Ulcer)/238.jpg,1,330,train
+DFU/Patches/Abnormal(Ulcer)/119.jpg,1,331,train
+DFU/Patches/Abnormal(Ulcer)/165.jpg,1,332,train
+DFU/Patches/Abnormal(Ulcer)/204.jpg,1,652,val
+DFU/Patches/Abnormal(Ulcer)/12.jpg,1,333,train
+DFU/Patches/Abnormal(Ulcer)/224.jpg,1,334,val
+DFU/Patches/Abnormal(Ulcer)/141.jpg,1,335,train
+DFU/Patches/Abnormal(Ulcer)/92.jpg,1,336,train
+DFU/Patches/Abnormal(Ulcer)/495.jpg,1,337,test
+DFU/Patches/Abnormal(Ulcer)/122.jpg,1,338,val
+DFU/Patches/Abnormal(Ulcer)/293.jpg,1,641,val
+DFU/Patches/Abnormal(Ulcer)/497.jpg,1,339,train
+DFU/Patches/Abnormal(Ulcer)/305.jpg,1,340,train
+DFU/Patches/Abnormal(Ulcer)/11.jpg,1,341,train
+DFU/Patches/Abnormal(Ulcer)/491.jpg,1,342,val
+DFU/Patches/Abnormal(Ulcer)/70.jpg,1,343,train
+DFU/Patches/Abnormal(Ulcer)/439.jpg,1,344,test
+DFU/Patches/Abnormal(Ulcer)/210.jpg,1,676,train
+DFU/Patches/Abnormal(Ulcer)/453.jpg,1,345,train
+DFU/Patches/Abnormal(Ulcer)/181.jpg,1,346,train
+DFU/Patches/Abnormal(Ulcer)/484.jpg,1,347,train
+DFU/Patches/Abnormal(Ulcer)/405.jpg,1,348,train
+DFU/Patches/Abnormal(Ulcer)/472.jpg,1,349,train
+DFU/Patches/Abnormal(Ulcer)/259.jpg,1,350,train
+DFU/Patches/Abnormal(Ulcer)/389.jpg,1,635,train
+DFU/Patches/Abnormal(Ulcer)/34.jpg,1,351,test
+DFU/Patches/Abnormal(Ulcer)/411.jpg,1,352,train
+DFU/Patches/Abnormal(Ulcer)/27.jpg,1,353,train
+DFU/Patches/Abnormal(Ulcer)/432.jpg,1,354,val
+DFU/Patches/Abnormal(Ulcer)/370.jpg,1,355,train
+DFU/Patches/Abnormal(Ulcer)/399.jpg,1,622,train
+DFU/Patches/Abnormal(Ulcer)/294.jpg,1,629,test
+DFU/Patches/Abnormal(Ulcer)/479.jpg,1,356,test
+DFU/Patches/Abnormal(Ulcer)/409.jpg,1,357,train
+DFU/Patches/Abnormal(Ulcer)/51.jpg,1,358,train
+DFU/Patches/Abnormal(Ulcer)/262.jpg,1,359,val
+DFU/Patches/Abnormal(Ulcer)/448.jpg,1,360,val
+DFU/Patches/Abnormal(Ulcer)/132.jpg,1,361,train
+DFU/Patches/Abnormal(Ulcer)/52.jpg,1,362,train
+DFU/Patches/Abnormal(Ulcer)/341.jpg,1,363,train
+DFU/Patches/Abnormal(Ulcer)/21.jpg,1,364,train
+DFU/Patches/Abnormal(Ulcer)/4.jpg,1,365,train
+DFU/Patches/Abnormal(Ulcer)/418.jpg,1,366,train
+DFU/Patches/Abnormal(Ulcer)/309.jpg,1,367,test
+DFU/Patches/Abnormal(Ulcer)/365.jpg,1,368,val
+DFU/Patches/Abnormal(Ulcer)/312.jpg,1,369,train
+DFU/Patches/Abnormal(Ulcer)/184.jpg,1,370,train
+DFU/Patches/Abnormal(Ulcer)/300.jpg,1,653,train
+DFU/Patches/Abnormal(Ulcer)/250.jpg,1,371,train
+DFU/Patches/Abnormal(Ulcer)/297.jpg,1,633,train
+DFU/Patches/Abnormal(Ulcer)/493.jpg,1,372,train
+DFU/Patches/Abnormal(Ulcer)/125.jpg,1,373,train
+DFU/Patches/Abnormal(Ulcer)/128.jpg,1,374,train
+DFU/Patches/Abnormal(Ulcer)/172.jpg,1,375,train
+DFU/Patches/Abnormal(Ulcer)/95.jpg,1,376,val
+DFU/Patches/Abnormal(Ulcer)/3.jpg,1,377,train
+DFU/Patches/Abnormal(Ulcer)/442.jpg,1,378,test
+DFU/Patches/Abnormal(Ulcer)/36.jpg,1,644,train
+DFU/Patches/Abnormal(Ulcer)/384.jpg,1,636,test
+DFU/Patches/Abnormal(Ulcer)/217.jpg,1,379,train
+DFU/Patches/Abnormal(Ulcer)/386.jpg,1,654,train
+DFU/Patches/Abnormal(Ulcer)/96.jpg,1,380,val
+DFU/Patches/Abnormal(Ulcer)/348.jpg,1,381,train
+DFU/Patches/Abnormal(Ulcer)/404.jpg,1,382,train
+DFU/Patches/Abnormal(Ulcer)/144.jpg,1,383,train
+DFU/Patches/Abnormal(Ulcer)/110.jpg,1,648,train
+DFU/Patches/Abnormal(Ulcer)/413.jpg,1,384,train
+DFU/Patches/Abnormal(Ulcer)/407.jpg,1,385,train
+DFU/Patches/Abnormal(Ulcer)/325.jpg,1,386,train
+DFU/Patches/Abnormal(Ulcer)/510.jpg,1,387,test
+DFU/Patches/Abnormal(Ulcer)/437.jpg,1,388,test
+DFU/Patches/Abnormal(Ulcer)/385.jpg,1,652,val
+DFU/Patches/Abnormal(Ulcer)/475.jpg,1,389,train
+DFU/Patches/Abnormal(Ulcer)/471.jpg,1,390,train
+DFU/Patches/Abnormal(Ulcer)/63.jpg,1,391,val
+DFU/Patches/Abnormal(Ulcer)/398.jpg,1,639,train
+DFU/Patches/Abnormal(Ulcer)/162.jpg,1,655,train
+DFU/Patches/Abnormal(Ulcer)/231.jpg,1,392,train
+DFU/Patches/Abnormal(Ulcer)/499.jpg,1,393,train
+DFU/Patches/Abnormal(Ulcer)/508.jpg,1,394,train
+DFU/Patches/Abnormal(Ulcer)/19.jpg,1,395,train
+DFU/Patches/Abnormal(Ulcer)/201.jpg,1,396,train
+DFU/Patches/Abnormal(Ulcer)/303.jpg,1,397,test
+DFU/Patches/Abnormal(Ulcer)/87.jpg,1,646,train
+DFU/Patches/Abnormal(Ulcer)/47.jpg,1,398,val
+DFU/Patches/Abnormal(Ulcer)/282.jpg,1,399,train
+DFU/Patches/Abnormal(Ulcer)/93.jpg,1,400,train
+DFU/Patches/Abnormal(Ulcer)/470.jpg,1,401,train
+DFU/Patches/Abnormal(Ulcer)/170.jpg,1,402,train
+DFU/Patches/Abnormal(Ulcer)/428.jpg,1,403,test
+DFU/Patches/Abnormal(Ulcer)/324.jpg,1,404,train
+DFU/Patches/Abnormal(Ulcer)/457.jpg,1,405,train
+DFU/Patches/Abnormal(Ulcer)/14.jpg,1,406,val
+DFU/Patches/Abnormal(Ulcer)/18.jpg,1,649,train
+DFU/Patches/Abnormal(Ulcer)/175.jpg,1,653,train
+DFU/Patches/Abnormal(Ulcer)/268.jpg,1,407,train
+DFU/Patches/Abnormal(Ulcer)/345.jpg,1,408,train
+DFU/Patches/Abnormal(Ulcer)/316.jpg,1,640,train
+DFU/Patches/Abnormal(Ulcer)/226.jpg,1,409,train
+DFU/Patches/Abnormal(Ulcer)/462.jpg,1,410,test
+DFU/Patches/Abnormal(Ulcer)/116.jpg,1,411,test
+DFU/Patches/Abnormal(Ulcer)/78.jpg,1,412,train
+DFU/Patches/Abnormal(Ulcer)/320.jpg,1,413,train
+DFU/Patches/Abnormal(Ulcer)/367.jpg,1,414,val
+DFU/Patches/Abnormal(Ulcer)/433.jpg,1,415,train
+DFU/Patches/Abnormal(Ulcer)/266.jpg,1,647,train
+DFU/Patches/Abnormal(Ulcer)/245.jpg,1,654,train
+DFU/Patches/Abnormal(Ulcer)/335.jpg,1,416,train
+DFU/Patches/Abnormal(Ulcer)/460.jpg,1,674,train
+DFU/Patches/Abnormal(Ulcer)/232.jpg,1,417,val
+DFU/Patches/Abnormal(Ulcer)/108.jpg,1,418,test
+DFU/Patches/Abnormal(Ulcer)/49.jpg,1,419,train
+DFU/Patches/Abnormal(Ulcer)/203.jpg,1,420,train
+DFU/Patches/Abnormal(Ulcer)/505.jpg,1,421,train
+DFU/Patches/Abnormal(Ulcer)/66.jpg,1,422,test
+DFU/Patches/Abnormal(Ulcer)/511.jpg,1,423,train
+DFU/Patches/Abnormal(Ulcer)/298.jpg,1,655,train
+DFU/Patches/Abnormal(Ulcer)/483.jpg,1,424,train
+DFU/Patches/Abnormal(Ulcer)/306.jpg,1,425,train
+DFU/Patches/Abnormal(Ulcer)/395.jpg,1,641,val
+DFU/Patches/Abnormal(Ulcer)/423.jpg,1,426,val
+DFU/Patches/Abnormal(Ulcer)/307.jpg,1,427,train
+DFU/Patches/Abnormal(Ulcer)/504.jpg,1,428,train
+DFU/Patches/Abnormal(Ulcer)/129.jpg,1,429,train
+DFU/Patches/Abnormal(Ulcer)/2.jpg,1,430,train
+DFU/Patches/Abnormal(Ulcer)/205.jpg,1,431,val
+DFU/Patches/Abnormal(Ulcer)/422.jpg,1,432,test
+DFU/Patches/Abnormal(Ulcer)/133.jpg,1,433,train
+DFU/Patches/Abnormal(Ulcer)/304.jpg,1,434,train
+DFU/Patches/Abnormal(Ulcer)/315.jpg,1,435,test
+DFU/Patches/Abnormal(Ulcer)/134.jpg,1,436,train
+DFU/Patches/Abnormal(Ulcer)/218.jpg,1,437,train
+DFU/Patches/Abnormal(Ulcer)/249.jpg,1,438,train
+DFU/Patches/Abnormal(Ulcer)/213.jpg,1,439,train
+DFU/Patches/Abnormal(Ulcer)/431.jpg,1,440,train
+DFU/Patches/Abnormal(Ulcer)/461.jpg,1,441,train
+DFU/Patches/Abnormal(Ulcer)/136.jpg,1,442,train
+DFU/Patches/Abnormal(Ulcer)/454.jpg,1,443,train
+DFU/Patches/Abnormal(Ulcer)/364.jpg,1,444,val
+DFU/Patches/Abnormal(Ulcer)/90.jpg,1,445,train
+DFU/Patches/Abnormal(Ulcer)/25.jpg,1,446,train
+DFU/Patches/Abnormal(Ulcer)/147.jpg,1,447,train
