@@ -56,6 +56,13 @@
 - [逐張預測與重疊篩查 CSV](results/external_validation/external_predictions.csv)
 - [模型卡](results/external_validation/model_card.json)
 
+## 期末組員成果與系統整合
+
+- **固定切分重跑（陳思宇）**：[可重現性檢查](results/fixed_split_siyu/final_reproducibility_check.csv)、[各種子 AUC 等指標的群組 bootstrap CI](results/fixed_split_siyu/final_bootstrap_ci_by_run.csv)、[配對差異](results/fixed_split_siyu/final_paired_differences.csv)。25 項指標中 1 項超過原設定差異門檻（E1 Specificity +0.008）；36 組配對比較中 35 組的記錄區間包含 0。保留此組員成果，不與惠心的固定切分重跑、五折或 AZH 結果混用。
+- **Grad-CAM 與錯誤分析（陳品婕）**：[Notebook](notebooks/DFU_ErrorAnalysis_GradCAM.ipynb)、[Grad-CAM 函式](src/gradcam.py)、[統計與重現說明](results/error_analysis/README.md)。採期中一致的 739/155/161 切分、E3/E4 seed 42；結果來自 PR #13。
+- **DFU Lab 系統（張鉯喬）**：[程式](issue11/app.py)、[核心推論](issue11/core.py)、[依賴](issue11/requirements.txt)、[PR #14 與附件](https://github.com/Cammy0712/DFU-Wound-Detection/pull/14)。介面支援 E3 與 E4 的 seed 42 權重及 Grad-CAM；權重需由組內取得，放在 `issue11/weights/`，並以 [SHA-256 清單](issue11/sha256.txt)核對來源。不可直接替換成惠心本次重跑權重，因訓練切分及 checkpoint 欄位可能不同。系統的測試紀錄、展示影片與操作說明請參閱 PR #14 所列歷史版本附件。
+- 系統啟動（於專案根目錄）：`cd issue11` → `python -m pip install -r requirements.txt` → `streamlit run app.py`。需符合原組員依賴版本及權重規格。合併後尚待組長在實機驗收；目前不可宣稱本次已重新測試或完成臨床系統介接。
+
 ## 研究流程
 資料蒐集與標籤確認 → 資料品質與偏誤診斷 → 近似重複影像分組 → 資料集切分 → 影像前處理 → 模型實驗 → 效能評估 → 結果分析。
 
@@ -78,7 +85,7 @@
 透過 [GitHub Issues](https://github.com/Cammy0712/DFU-Wound-Detection/issues) 追蹤各組員任務，並使用 GitHub Projects 管理 Todo、In Progress、Done 狀態。
 
 ## 研究狀態
-期末補充 E1、E4 五折群組交叉驗證與 AZH 外部皮膚區塊探索性測試已完成；期末報告及系統成果持續整合。
+期末補充 E1、E4 五折群組交叉驗證與 AZH 外部皮膚區塊探索性測試已完成；Grad-CAM 與 DFU Lab 原型程式已合併，期末報告及實機驗收持續整理。
 
 ## 注意事項
 本專題為學術研究用途，模型結果不應直接作為臨床診斷依據。
