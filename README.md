@@ -38,6 +38,24 @@
 
 固定切分重跑結果為 738/156/161，與期中 739/155/161 不同，不能視為完全重現；保留原期中與組員實驗成果，另列五折結果。資料集授權未確認，不重新散布原始影像或含原始影像的案例圖。
 
+## 期末補充實驗：AZH 外部皮膚區塊測試
+
+資料來源：[AZH wound_classification](https://github.com/uwm-bigdata/wound_classification)，參考 Rostami 等人 (2021), DOI: [10.1016/j.compbiomed.2021.104536](https://doi.org/10.1016/j.compbiomed.2021.104536)。使用實際下載的 ROI.zip 中 D（糖尿病傷口）154 張、N（正常皮膚）100 張，排除其他傷口及背景類別。另一份 wound_localization 資料僅有通用 wound 標籤，未納入。以原始 1,055 張內部影像進行抗旋轉／翻轉 dHash 跨資料集篩查（最小漢明距離 ≤ 4），47 張正常皮膚影像被標記疑似重疊而排除，保留 207 張（D 154、N 53）。疑似相似並不等於確認重複，因此同時報告全候選與篩查後結果。
+
+沿用本次固定切分重跑由驗證集選定的 E4 EfficientNet-B0（seed 42）權重、RGB 224×224、ImageNet 正規化與固定閾值 0.5，不以外部資料調整或重新訓練模型；非五折模型集成，亦非思宇的 E3 seed 43 權重。
+
+| 外部測試範圍 | n | Accuracy | Sensitivity | Specificity | F1 | AUC | TN/FP/FN/TP |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 全部候選 | 254 | 0.9921 | 0.9870 | 1.0000 | 0.9935 | 0.9999 | 100/0/2/152 |
+| 排除疑似重疊 | 207 | 0.9903 | 0.9870 | 1.0000 | 0.9935 | 0.9998 | 53/0/2/152 |
+
+限制：此為探索性跨資料集皮膚區塊二元分類，D/N 標籤不保證每張影像皆來自足部，亦缺乏病人 ID，無法證明病人層級獨立或完全排除近似重複。47 張被排除的正常皮膚可能包含 dHash 誤判；特異度 1.000 僅代表該樣本觀察結果。未完成整足照片二元驗證或臨床驗證。原始影像及權重未公開；資料完整授權尚未確認。
+
+- [實驗 Notebook](notebooks/DFU_GroupKFold_Final.ipynb)
+- [外部測試摘要 CSV](results/external_validation/external_validation_summary.csv)
+- [逐張預測與重疊篩查 CSV](results/external_validation/external_predictions.csv)
+- [模型卡](results/external_validation/model_card.json)
+
 ## 研究流程
 資料蒐集與標籤確認 → 資料品質與偏誤診斷 → 近似重複影像分組 → 資料集切分 → 影像前處理 → 模型實驗 → 效能評估 → 結果分析。
 
@@ -60,7 +78,7 @@
 透過 [GitHub Issues](https://github.com/Cammy0712/DFU-Wound-Detection/issues) 追蹤各組員任務，並使用 GitHub Projects 管理 Todo、In Progress、Done 狀態。
 
 ## 研究狀態
-期末補充 E1、E4 五折群組交叉驗證已完成；期末報告及實驗檔案持續整理。
+期末補充 E1、E4 五折群組交叉驗證與 AZH 外部皮膚區塊探索性測試已完成；期末報告及系統成果持續整合。
 
 ## 注意事項
 本專題為學術研究用途，模型結果不應直接作為臨床診斷依據。
