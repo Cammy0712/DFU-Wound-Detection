@@ -181,30 +181,41 @@ def main():
         return G.overlay(rgb, G.normalize_cam(raw, 'reference', ref), P['alpha'], P['cmap'], P['alpha_mode'],
                          P['min_show'], P['gamma'])
 
-    def before_after(key, cases, fn):
-        fig = plt.figure(figsize=(9.6, 2.75 * len(cases)))
-        gs = fig.add_gridspec(len(cases), 4, width_ratios=[1, 1, 1, 0.07], wspace=0.08, hspace=0.35)
+    GRAY = np.full((G.IMG_SIZE, G.IMG_SIZE, 3), 200, np.uint8)   # 不含原圖版本的底色
+
+    def before_after(key, cases, fn, public=False):
+        """public=True：不放原圖、熱圖疊在灰色底上（可公開）；False：疊在原圖上（只留本機）。"""
+        ncol = 2 if public else 3
+        fig = plt.figure(figsize=(3.2 * ncol, 2.75 * len(cases)))
+        gs = fig.add_gridspec(len(cases), ncol + 1, width_ratios=[1] * ncol + [0.07], wspace=0.08, hspace=0.35)
         for i, (fname, tag) in enumerate(cases):
             tgt = 0 if tag.startswith('TN') else 1
             cname = 'Abnormal' if tgt else 'Normal'
             r, raw = cams_for(key, fname, tgt, 0 if tag[:2] in ('TN', 'FP') else 1)
-            for j, (img, t) in enumerate([(r['rgb'], '原圖'), (legacy(r['rgb'], raw), '改善前：jet、逐張 min-max、α=0.4'),
-                                          (improved(r['rgb'], raw, refs[key][cname]), f'改善後：{G.RECOMMENDED_CMAP}、參考值正規化、自適應透明度')]):
+            base = GRAY if public else r['rgb']
+            panels = [(legacy(base, raw), '改善前：jet、逐張 min-max、α=0.4'),
+                      (improved(base, raw, refs[key][cname]), f'改善後：{G.RECOMMENDED_CMAP}、參考值正規化、自適應透明度')]
+            if not public:
+                panels.insert(0, (r['rgb'], '原圖'))
+            for j, (img, t) in enumerate(panels):
                 ax = fig.add_subplot(gs[i, j]); ax.imshow(img); ax.axis('off')
-                ax.set_title(t, fontsize=8)
+                ax.set_title(t.replace('：', '\n') if public else t, fontsize=8)
             fig.text(0.01, 1 - (i + 0.5) / len(cases),
                      f'{tag}\n{fname}\nP={r["p"]:.3f}\n目標：{cname}\n熱度強度={raw.max() / refs[key][cname]:.2f}', fontsize=8.5, va='center')
-        cax = fig.add_subplot(gs[len(cases) // 2 - 1:len(cases) // 2 + 1, 3])
+        cax = fig.add_subplot(gs[len(cases) // 2 - 1:len(cases) // 2 + 1, ncol])
         sm = matplotlib.cm.ScalarMappable(cmap=G.RECOMMENDED_CMAP, norm=matplotlib.colors.Normalize(0, 1))
         cb = fig.colorbar(sm, cax=cax); cb.set_ticks([0, 0.5, 1])
         cb.set_label('改善後熱度（相對驗證集參考值）\n0＝無貢獻　1＝達參考值以上', fontsize=8)
-        fig.suptitle(f'{MODELS[key][2]}：Grad-CAM 熱圖改善前後比較', fontsize=11)
-        fig.subplots_adjust(left=0.12, right=0.88, top=0.93, bottom=0.02)
-        fig.savefig(os.path.join(a.local_out, fn), dpi=180)
+        fig.suptitle(f'{MODELS[key][2]}：Grad-CAM 熱圖改善前後比較' + ('（僅熱圖，灰底）' if public else ''), fontsize=11)
+        fig.subplots_adjust(left=0.17 if public else 0.12, right=0.86 if public else 0.88, top=0.93, bottom=0.02)
+        fig.savefig(os.path.join(a.out if public else a.local_out, fn), dpi=180)
         plt.close(fig)
 
-    before_after('E3', [('427.jpg', 'TP'), ('118.jpg', 'FP'), ('416.jpg', 'FN（HR）'), ('208.jpg', 'TN')], 'before_after_E3.png')
-    before_after('E4', [('420.jpg', 'TP'), ('118.jpg', 'FP'), ('214.jpg', 'FN（HR）'), ('8.jpg', 'TN')], 'before_after_E4.png')
+    CASES = {'E3': [('427.jpg', 'TP'), ('118.jpg', 'FP'), ('416.jpg', 'FN（HR）'), ('208.jpg', 'TN')],
+             'E4': [('420.jpg', 'TP'), ('118.jpg', 'FP'), ('214.jpg', 'FN（HR）'), ('8.jpg', 'TN')]}
+    for key, cs in CASES.items():
+        before_after(key, cs, f'before_after_{key}.png')                          # 含原圖：只留本機
+        before_after(key, cs, f'before_after_{key}_heatmap_only.png', public=True)  # 不含原圖：可公開
 
     # 色彩映射比較
     r, raw = cams_for('E3', '118.jpg', 1, 0)
