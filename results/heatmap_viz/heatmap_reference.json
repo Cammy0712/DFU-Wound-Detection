@@ -1,0 +1,17 @@
+{
+  "method": "驗證集該類影像單張熱圖最大值的第 95 百分位數；norm=\"reference\" 時 cam = clip(raw / ref, 0, 1)",
+  "target_layer": {
+    "E3": "layer4[-1]",
+    "E4": "features[-1]"
+  },
+  "ref": {
+    "E3": {
+      "Abnormal": 0.4971359372138977,
+      "Normal": 0.15750005841255188
+    },
+    "E4": {
+      "Abnormal": 0.5388733744621277,
+      "Normal": 0.2992253005504608
+    }
+  }
+}
